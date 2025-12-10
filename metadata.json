@@ -1,0 +1,8 @@
+{
+  "name": "Arogya",
+  "description": "Arogya is your human-like preventive health companion, blending intuitive data analysis with empathetic coaching.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
